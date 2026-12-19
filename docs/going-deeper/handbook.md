@@ -14,6 +14,10 @@ Version 1.1
 
 *John G. Tittle • Curriculum draft v1.2, May 2026*
 
+!!! note "Adult-edition seed notice"
+
+    This handbook is carried from the family edition as seed material. In the adult year, the [Leadership Year Handbook](../leadership-year-handbook.md) governs wherever the two differ, and the [Adult Register Key](../adult-register-key.md) says how to read family-edition language until this file's adult rewrite lands. In particular, the minors-safeguarding apparatus applies only where minors are present; the adult year's safeguarding frame is the Leadership Year Handbook, with counsel review belonging to the entry gate.
+
 **Contents**
 
 ## This handbook
@@ -952,10 +956,6 @@ Both partners initial: \_\_\_\_\_\_\_\_\_\_\_ / \_\_\_\_\_\_\_\_\_\_\_ Date: \_\
 *From Hebrews 12:1–2 — ‘let us run with endurance the race that is set before us, looking to Jesus.’*
 
 *The Rhythm Card is the practical architecture of endurance. The looking-to-Jesus is the practice. The race is the formation walking out across years and decades.*
-
-!!! note "Adult-edition seed notice"
-
-    This handbook is carried from the family edition as seed material. In the adult year, the [Leadership Year Handbook](../leadership-year-handbook.md) governs wherever the two differ, and the [Adult Register Key](../adult-register-key.md) says how to read family-edition language until this file's adult rewrite lands. In particular, the minors-safeguarding apparatus applies only where minors are present; the adult year's safeguarding frame is the Leadership Year Handbook, with counsel review belonging to the entry gate.
 
 # Appendix G — Integrated v1.2 Addenda
 
